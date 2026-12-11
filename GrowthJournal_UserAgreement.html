@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Growth Journal · User Agreement</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --card: #fffcf7;
+      --ink: #1e2a24;
+      --muted: #6b736e;
+      --line: #e6e0d6;
+      --sage: #2f6b54;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand { font-family: "Iowan Old Style", "Songti SC", serif; }
+    .brand small { display: block; color: var(--muted); font-family: inherit; margin-top: 4px; }
+    h1 { font-size: 32px; margin: 0; line-height: 1.2; }
+    .switch {
+      display: flex;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .switch button.active { background: var(--sage); color: #fff; }
+    .card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.04);
+    }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+    h2 { font-size: 18px; margin: 28px 0 8px; color: var(--sage); }
+    p, li { color: var(--ink); font-size: 15px; }
+    ul { padding-left: 1.2em; }
+    a { color: var(--sage); }
+    .lang { display: none; }
+    .lang.show { display: block; }
+    footer { margin-top: 24px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1 data-zh="成长记用户协议" data-en="Growth Journal User Agreement">成长记用户协议</h1>
+        <small>Growth Journal</small>
+      </div>
+      <div class="switch" role="group" aria-label="Language">
+        <button type="button" id="btn-zh" onclick="setLang('zh')">中文</button>
+        <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <div class="card">
+      <section class="lang" id="zh">
+        <p class="meta">生效日期：2026 年 12 月 1 日　应用：成长记（Growth Journal）</p>
+        <p>欢迎使用成长记。下载、安装或使用本应用，即表示你已阅读并同意本协议。若不同意，请勿使用并卸载应用。</p>
+
+        <h2>1. 协议范围</h2>
+        <p>本协议是你与成长记运营方之间关于使用 iPhone 应用「成长记」的约定。应用仅提供个人成长记录工具，包括日志、习惯打卡、目标与本地统计，不构成医疗、心理咨询、教育或任何专业建议。</p>
+
+        <h2>2. 使用许可</h2>
+        <p>我们授予你一项个人的、不可转让的、非独占的许可，仅可在你拥有或控制的 iPhone 上按照系统规则使用本应用。你不得：</p>
+        <ul>
+          <li>复制、出租、出售或反向工程应用（法律允许的除外）；</li>
+          <li>利用应用从事违法、侵权或侵害他人权益的活动；</li>
+          <li>干扰应用正常运行，或试图绕过安全与完整保护。</li>
+        </ul>
+
+        <h2>3. 你的内容</h2>
+        <p>你在应用中撰写的日志、习惯、目标及其他记录归你所有。你应保证内容合法，并自行承担因内容引起的责任。成长记将内容保存在本机，不会主张对你日记内容的知识产权，但你授权我们仅为提供、维护和展示应用功能而在设备本地处理这些内容。</p>
+
+        <h2>4. 本地存储与备份</h2>
+        <p>数据默认只存在你的设备上。设备丢失、损坏、系统升级、误操作或卸载应用都可能导致记录无法恢复。请使用应用内的导出备份，或依赖你自己的设备备份策略。运营方不承诺云端保存或找回数据。</p>
+
+        <h2>5. 服务变更</h2>
+        <p>我们可能更新应用功能、界面或停止维护某一版本。更新可能需要你安装新版本。对于仍支持 iOS 15 的版本，我们将在能力范围内保持基本可用，但不保证某一功能永久存在。</p>
+
+        <h2>6. 免责声明</h2>
+        <p>应用按「现状」提供。在适用法律允许的范围内，我们不对以下事项作出保证：不中断、无错误、完全满足你的特定目的，或记录永不丢失。因使用或无法使用本应用造成的间接损失、数据丢失、利润损失，我们在法律允许范围内不承担责任。依法不能排除的责任不受本条影响。</p>
+
+        <h2>7. 终止</h2>
+        <p>你可以随时停止使用并卸载应用。若你严重违反本协议，我们有权停止向你提供后续更新。终止后，本机数据的处理仍适用当时的隐私政策。</p>
+
+        <h2>8. 隐私</h2>
+        <p>个人信息处理见 <a href="GrowthJournal_PrivacyPolicy.html">《成长记隐私政策》</a>，该政策与本协议一并适用。</p>
+
+        <h2>9. 协议修改</h2>
+        <p>我们可能修订本协议并更新生效日期。修订后继续使用应用，视为接受修订内容。重大变更建议你重新阅读本页。</p>
+
+        <h2>10. 其他</h2>
+        <p>本协议的解释与履行，在不与强制法律冲突的前提下，适用中华人民共和国法律。争议应首先友好协商；协商不成的，由被告住所地有管辖权的法院管辖（若运营方在中国境内无可确定住所，则按法律规定确定）。若某条款被认定为无效，其余条款仍然有效。</p>
+        <p>问题请见 <a href="GrowthJournal_Support.html">支持页面</a> 或发送邮件至 <a href="mailto:support@growthjournal.app">support@growthjournal.app</a>。</p>
+      </section>
+
+      <section class="lang" id="en">
+        <p class="meta">Effective: 1 December 2026 · App: Growth Journal (成长记)</p>
+        <p>By downloading, installing, or using Growth Journal, you agree to this User Agreement. If you do not agree, do not use the app and uninstall it.</p>
+
+        <h2>1. Scope</h2>
+        <p>This agreement is between you and the operator of Growth Journal regarding the iPhone app. The app is a personal growth journal for notes, habits, goals, and on-device insights. It is not medical, psychological, educational, or other professional advice.</p>
+
+        <h2>2. License</h2>
+        <p>We grant you a personal, non-transferable, non-exclusive license to use the app on an iPhone you own or control, in line with the App Store and iOS rules. You may not:</p>
+        <ul>
+          <li>copy, rent, sell, or reverse engineer the app except as allowed by law;</li>
+          <li>use the app for illegal, infringing, or harmful activity;</li>
+          <li>interfere with the app or attempt to bypass integrity protections.</li>
+        </ul>
+
+        <h2>3. Your content</h2>
+        <p>You own the journal entries, habits, goals, and other records you create. You are responsible for making sure that content is lawful. Growth Journal stores it on your device. We do not claim intellectual property in your writing. You grant us permission to process that content locally on the device solely to provide the app’s features.</p>
+
+        <h2>4. Local storage and backups</h2>
+        <p>Data stays on your device by default. Loss, damage, OS updates, mistakes, or uninstalling can make records unrecoverable. Use in-app export or your own device backup. We do not promise cloud storage or data recovery.</p>
+
+        <h2>5. Changes to the app</h2>
+        <p>We may update features, the interface, or stop maintaining a version. Updates may require installing a new build. We aim to keep the iOS 15 build usable, but no feature is guaranteed forever.</p>
+
+        <h2>6. Disclaimer</h2>
+        <p>The app is provided “as is.” To the extent permitted by law, we do not warrant uninterrupted or error-free use, fitness for a particular purpose, or that records will never be lost. We are not liable for indirect damages, data loss, or lost profits arising from use or inability to use the app, except where liability cannot be excluded.</p>
+
+        <h2>7. Termination</h2>
+        <p>You may stop using and uninstall the app at any time. We may stop providing further updates if you materially breach this agreement. After termination, the Privacy Policy still describes how local data is treated.</p>
+
+        <h2>8. Privacy</h2>
+        <p>See the <a href="GrowthJournal_PrivacyPolicy.html">Growth Journal Privacy Policy</a>, which applies together with this agreement.</p>
+
+        <h2>9. Changes to this agreement</h2>
+        <p>We may revise this agreement and update the effective date. Continued use after a revision means you accept it. Please re-read this page after material changes.</p>
+
+        <h2>10. General</h2>
+        <p>If a provision is held invalid, the rest remains in force. Where mandatory law does not require otherwise, this agreement is governed by the laws of the People’s Republic of China. Disputes should first be discussed in good faith; if unresolved, they may be brought in a court of competent jurisdiction as required by applicable law.</p>
+        <p>Questions: <a href="GrowthJournal_Support.html">support page</a> or <a href="mailto:support@growthjournal.app">support@growthjournal.app</a>.</p>
+      </section>
+    </div>
+    <footer data-zh="成长记 · 使用应用即表示同意本协议。" data-en="Growth Journal · Use of the app means you accept this agreement.">成长记 · 使用应用即表示同意本协议。</footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      var zh = lang === "zh";
+      document.documentElement.lang = zh ? "zh-Hans" : "en";
+      document.getElementById("zh").classList.toggle("show", zh);
+      document.getElementById("en").classList.toggle("show", !zh);
+      document.getElementById("btn-zh").classList.toggle("active", zh);
+      document.getElementById("btn-en").classList.toggle("active", !zh);
+      document.querySelectorAll("[data-zh]").forEach(function (el) {
+        el.textContent = zh ? el.getAttribute("data-zh") : el.getAttribute("data-en");
+      });
+      try { localStorage.setItem("gj-lang", lang); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem("gj-lang"); } catch (e) {}
+    var start = saved || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+    setLang(start);
+  </script>
+</body>
+</html>

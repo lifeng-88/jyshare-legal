@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Growth Journal · Support</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --card: #fffcf7;
+      --ink: #1e2a24;
+      --muted: #6b736e;
+      --line: #e6e0d6;
+      --sage: #2f6b54;
+      --sage-soft: #dce8e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand { font-family: "Iowan Old Style", "Songti SC", serif; }
+    .brand small { display: block; color: var(--muted); font-family: inherit; margin-top: 4px; }
+    h1 { font-size: 32px; margin: 0; line-height: 1.2; }
+    .switch {
+      display: flex;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .switch button.active { background: var(--sage); color: #fff; }
+    .card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.04);
+      margin-bottom: 16px;
+    }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin: 28px 0 8px; color: var(--sage); }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--ink); font-size: 15px; }
+    ul { padding-left: 1.2em; }
+    a { color: var(--sage); }
+    .lang { display: none; }
+    .lang.show { display: block; }
+    .cta {
+      display: inline-block;
+      background: var(--sage);
+      color: #fff !important;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-right: 8px;
+      margin-top: 8px;
+    }
+    .cta.ghost {
+      background: var(--sage-soft);
+      color: var(--sage) !important;
+    }
+    footer { margin-top: 8px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1 data-zh="成长记支持" data-en="Growth Journal Support">成长记支持</h1>
+        <small>Growth Journal</small>
+      </div>
+      <div class="switch" role="group" aria-label="Language">
+        <button type="button" id="btn-zh" onclick="setLang('zh')">中文</button>
+        <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <div class="card">
+      <section class="lang" id="zh">
+        <p class="meta">iOS 15 及以上 · 仅 iPhone · 竖屏</p>
+        <p>成长记把心情、习惯和目标记在本机。下面是常见问题。若仍无法解决，欢迎发邮件，我们会在合理时间内回复。</p>
+        <p>
+          <a class="cta" href="mailto:support@growthjournal.app?subject=成长记支持">发送邮件</a>
+          <a class="cta ghost" href="GrowthJournal_PrivacyPolicy.html">隐私政策</a>
+          <a class="cta ghost" href="GrowthJournal_UserAgreement.html">用户协议</a>
+        </p>
+
+        <h2>应用打不开或闪退</h2>
+        <ul>
+          <li>确认系统为 iOS 15 或更高版本，且在 iPhone 上运行；</li>
+          <li>完全退出应用后重开，或重启 iPhone；</li>
+          <li>如仍失败，删除应用会清除本机记录，请先在「设置」中导出备份再重装。</li>
+        </ul>
+
+        <h2>记录不见了</h2>
+        <ul>
+          <li>成长记不上传云端。换机、卸载或清理存储都可能丢掉数据；</li>
+          <li>若你导出过 JSON 备份，可在设置中「导入备份」（会替换当前数据）；</li>
+          <li>若开启过 iCloud 或电脑备份整个设备，可尝试从系统备份恢复整台 iPhone。</li>
+        </ul>
+
+        <h2>如何备份</h2>
+        <p>打开「今日」或「洞察」中的设置 → 导出备份 → 用系统分享保存到文件、邮件或电脑。建议定期导出。导入前请确认文件来自成长记，导入会覆盖现有日志、习惯、目标与设置。</p>
+
+        <h2>每日提醒没有出现</h2>
+        <ul>
+          <li>在应用设置中打开「每日提醒」并选择时间；</li>
+          <li>到 iPhone「设置 → 通知 → 成长记」允许通知；</li>
+          <li>专注模式、静音或低电量可能延迟提醒。</li>
+        </ul>
+
+        <h2>语言与外观</h2>
+        <p>设置中可选择跟随系统、简体中文或 English，以及浅色 / 深色。已写下的日志和习惯名称不会自动翻译，会保持保存时的文字。</p>
+
+        <h2>习惯打卡与补打卡</h2>
+        <p>在习惯列表点选当天圆圈即可打卡。进入习惯详情后，可在近 12 周热力图上补今天及过去的日期，不能给未来打卡。暂时不用的习惯可以归档，不必删除。</p>
+
+        <h2>联系我们时请带上</h2>
+        <ul>
+          <li>iPhone 型号与 iOS 版本；</li>
+          <li>应用版本（当前为 1.0）；</li>
+          <li>问题出现的步骤，以及是否可以稳定复现。</li>
+        </ul>
+        <p>邮箱：<a href="mailto:support@growthjournal.app">support@growthjournal.app</a><br>请勿在邮件中粘贴完整日记内容。</p>
+      </section>
+
+      <section class="lang" id="en">
+        <p class="meta">iOS 15 or later · iPhone only · Portrait</p>
+        <p>Growth Journal keeps moods, habits, and goals on your device. Start with the questions below. If you still need help, email us and we will reply in a reasonable time.</p>
+        <p>
+          <a class="cta" href="mailto:support@growthjournal.app?subject=Growth%20Journal%20Support">Email support</a>
+          <a class="cta ghost" href="GrowthJournal_PrivacyPolicy.html">Privacy Policy</a>
+          <a class="cta ghost" href="GrowthJournal_UserAgreement.html">User Agreement</a>
+        </p>
+
+        <h2>The app won't open or it crashes</h2>
+        <ul>
+          <li>Use iOS 15 or later on iPhone;</li>
+          <li>Force-quit and reopen, or restart the iPhone;</li>
+          <li>Reinstalling deletes local records. Export a backup in Settings first.</li>
+        </ul>
+
+        <h2>My records disappeared</h2>
+        <ul>
+          <li>Nothing is uploaded. Switching phones, uninstalling, or clearing storage can remove data;</li>
+          <li>If you exported a JSON backup, use Import backup in Settings (this replaces current data);</li>
+          <li>If you back up the whole device with iCloud or a computer, restore the iPhone from that backup.</li>
+        </ul>
+
+        <h2>How to back up</h2>
+        <p>Open Settings from Today or Insights → Export backup → share to Files, Mail, or a computer. Export regularly. Import only a Growth Journal file; import overwrites journal, habits, goals, and settings.</p>
+
+        <h2>Daily reminder does not appear</h2>
+        <ul>
+          <li>Enable Daily reminder in the app and pick a time;</li>
+          <li>Allow alerts in iPhone Settings → Notifications → Growth Journal;</li>
+          <li>Focus modes, silent mode, or Low Power Mode can delay alerts.</li>
+        </ul>
+
+        <h2>Language and appearance</h2>
+        <p>In Settings you can follow the system language, use Simplified Chinese or English, and choose light or dark appearance. Existing journal text and habit names are not auto-translated; they stay as saved.</p>
+
+        <h2>Habits and backfill</h2>
+        <p>Tap the circle on a habit to check in for today. Open habit details to backfill today or past days on the 12-week grid. Future days cannot be checked. Archive a habit instead of deleting it if you only need a break.</p>
+
+        <h2>When you email us, include</h2>
+        <ul>
+          <li>iPhone model and iOS version;</li>
+          <li>App version (currently 1.0);</li>
+          <li>Steps to reproduce, and whether it happens every time.</li>
+        </ul>
+        <p>Email: <a href="mailto:support@growthjournal.app">support@growthjournal.app</a><br>Please do not paste full journal entries in email.</p>
+      </section>
+    </div>
+    <footer data-zh="成长记 · support@growthjournal.app" data-en="Growth Journal · support@growthjournal.app">成长记 · support@growthjournal.app</footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      var zh = lang === "zh";
+      document.documentElement.lang = zh ? "zh-Hans" : "en";
+      document.getElementById("zh").classList.toggle("show", zh);
+      document.getElementById("en").classList.toggle("show", !zh);
+      document.getElementById("btn-zh").classList.toggle("active", zh);
+      document.getElementById("btn-en").classList.toggle("active", !zh);
+      document.querySelectorAll("[data-zh]").forEach(function (el) {
+        el.textContent = zh ? el.getAttribute("data-zh") : el.getAttribute("data-en");
+      });
+      try { localStorage.setItem("gj-lang", lang); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem("gj-lang"); } catch (e) {}
+    var start = saved || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+    setLang(start);
+  </script>
+</body>
+</html>
