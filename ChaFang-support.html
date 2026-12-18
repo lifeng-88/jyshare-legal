@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ChaFang Support · 茶方支持</title>
+  <meta name="description" content="Support and FAQ for ChaFang (茶方), a homemade milk-tea recipe app for iPhone.">
+  <style>
+    :root {
+      --cream: #F2F7F3;
+      --paper: #FBFDFA;
+      --ink: #1C3328;
+      --ink-soft: #5A7366;
+      --line: #D4E4D9;
+      --tea: #2F6B4F;
+      --matcha: #4F8F63;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    html[data-lang="zh"] .en { display: none; }
+    html[data-lang="en"] .zh { display: none; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 16px; margin-bottom: 28px;
+    }
+    .brand { display: flex; flex-direction: column; gap: 4px; }
+    .brand strong { font-size: 22px; letter-spacing: 0.02em; }
+    .brand span { color: var(--ink-soft); font-size: 13px; font-weight: 500; }
+    .lang {
+      display: flex; background: var(--paper); border: 1px solid var(--line);
+      border-radius: 999px; padding: 3px; flex-shrink: 0;
+    }
+    .lang button {
+      border: 0; background: transparent; color: var(--ink-soft);
+      font: 600 12px/1 inherit; padding: 8px 12px; border-radius: 999px; cursor: pointer;
+    }
+    html[data-lang="zh"] .lang [data-set="zh"],
+    html[data-lang="en"] .lang [data-set="en"] {
+      background: var(--tea); color: #fff;
+    }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+    .meta { color: var(--ink-soft); font-size: 13px; margin-bottom: 24px; }
+    .card {
+      background: var(--paper); border: 1px solid var(--line);
+      border-radius: 22px; padding: 24px 22px; margin-bottom: 16px;
+    }
+    h2 { font-size: 17px; margin: 0 0 10px; color: var(--tea); }
+    .card + .card h2 { }
+    p, li { font-size: 15px; color: var(--ink); }
+    .faq h3 { font-size: 15px; margin: 18px 0 6px; }
+    .faq h3:first-of-type { margin-top: 0; }
+    ul { padding-left: 1.15em; }
+    li { margin: 6px 0; }
+    a { color: var(--matcha); }
+    .cta {
+      display: inline-block; margin-top: 8px; background: var(--tea); color: #fff !important;
+      text-decoration: none; font-weight: 700; font-size: 15px;
+      padding: 12px 18px; border-radius: 18px;
+    }
+    footer { margin-top: 12px; font-size: 13px; color: var(--ink-soft); }
+    footer a { margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <strong class="zh">ChaFang</strong>
+        <strong class="en">ChaFang</strong>
+        <span class="zh">手作奶茶配方 · iPhone</span>
+        <span class="en">Homemade milk tea recipes · iPhone</span>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="zh">中文</button>
+        <button type="button" data-set="en">English</button>
+      </div>
+    </header>
+
+    <h1 class="zh">支持</h1>
+    <h1 class="en">Support</h1>
+    <p class="meta zh">茶方 1.0 · iPhone 竖屏 · iOS 15 及以上 · com.chafang.app</p>
+    <p class="meta en">ChaFang 1.0 · iPhone portrait · iOS 15 and later · com.chafang.app</p>
+
+    <section class="card">
+      <h2 class="zh">联系我们</h2>
+      <h2 class="en">Contact us</h2>
+      <p class="zh">使用、配方或账号以外的问题（茶方无需注册），请发邮件，我们会尽快回复。</p>
+      <p class="en">For help with the app or recipes — ChaFang has no accounts — email us and we will get back to you.</p>
+      <p>
+        <a class="cta" href="mailto:support@chafang.app">support@chafang.app</a>
+      </p>
+      <p class="zh">来信请注明系统版本、iPhone 型号，以及问题出现的页面（首页、配方、制作或设置）。</p>
+      <p class="en">Please include your iOS version, iPhone model, and the screen involved (Home, Recipes, Brewing or Settings).</p>
+    </section>
+
+    <section class="card faq">
+      <h2 class="zh">常见问题</h2>
+      <h2 class="en">FAQ</h2>
+
+      <h3 class="zh">如何切换中英文？</h3>
+      <h3 class="en">How do I switch language?</h3>
+      <p class="zh">打开「我的 → 设置 → 语言」，选择「跟随系统」「中文」或「English」。界面、配方名称、用料和步骤会立即切换。</p>
+      <p class="en">Go to Me → Settings → Language and choose System, 中文 or English. The interface, recipe names, ingredients and steps update immediately.</p>
+
+      <h3 class="zh">收藏、备料单和制作进度去哪了？</h3>
+      <h3 class="en">Where are saved recipes, the shopping list and brew progress?</h3>
+      <p class="zh">收藏在「收藏」标签。备料单在「我的」。未做完的配方可在配方页点「继续制作」。这些都只存在本机，换机或卸载后不会自动带过去。</p>
+      <p class="en">Saved recipes live on the Saved tab. The shopping list is under Me. Unfinished brews can be resumed on the recipe page. All of this stays on this device and is not synced if you switch phones or uninstall.</p>
+
+      <h3 class="zh">需要网络吗？</h3>
+      <h3 class="en">Does it need a network?</h3>
+      <p class="zh">浏览配方、收藏和制作本身不需要网络。安装来源会通过 AppsFlyer 联网记录，配方与偏好不会因此上传。</p>
+      <p class="en">Browsing recipes, saving them and brewing do not need a network. AppsFlyer contacts the network to record where the install came from. Recipes and preferences are not uploaded because of that.</p>
+
+      <h3 class="zh">如何清除数据？</h3>
+      <h3 class="en">How do I clear data?</h3>
+      <p class="zh">在「设置」底部可分别清除浏览记录、制作记录、搜索、备料单、未完成进度、每杯口味和全部收藏。</p>
+      <p class="en">At the bottom of Settings you can clear view history, brew history, searches, shopping list, unfinished progress, per-cup tastes and all saved recipes.</p>
+
+      <h3 class="zh">导出图片时为什么要相册权限？</h3>
+      <h3 class="en">Why does export ask for Photos access?</h3>
+      <p class="zh">只有在您选择把配方卡片存成图片时，才会请求「添加」到相册。也可以改用系统分享面板发给其他 App，而不写入相册。</p>
+      <p class="en">The app only asks to add an image when you export a recipe card. You can also share via the system sheet without saving to Photos.</p>
+
+      <h3 class="zh">热量和用量准吗？</h3>
+      <h3 class="en">Are calories and amounts exact?</h3>
+      <p class="zh">都是家庭厨房估算，会随份量和糖度变化。请按自己的口味和食材调整，并留意过敏原与食品安全。</p>
+      <p class="en">They are home-kitchen estimates and scale with servings and sugar. Adjust to your taste and ingredients, and watch allergens and food safety.</p>
+
+      <h3 class="zh">为什么不能横屏或用 iPad？</h3>
+      <h3 class="en">Why no landscape or iPad?</h3>
+      <p class="zh">当前版本按 iPhone 竖屏设计。请竖持 iPhone，系统需为 iOS 15 或更新。</p>
+      <p class="en">This version is designed for iPhone in portrait. Hold the phone upright, on iOS 15 or later.</p>
+
+      <h3 class="zh">计时或屏幕会不会锁屏？</h3>
+      <h3 class="en">Will the screen lock during a timer?</h3>
+      <p class="zh">设置里可打开「制作时屏幕常亮」，避免煮珍珠或焖茶时锁屏。离开制作页后会恢复系统默认。</p>
+      <p class="en">Turn on “Keep screen on while brewing” in Settings so the phone does not lock while pearls cook. Idle-timer behavior returns when you leave the brew screen.</p>
+    </section>
+
+    <section class="card">
+      <h2 class="zh">法律信息</h2>
+      <h2 class="en">Legal</h2>
+      <p class="zh"><a href="ChaFang-privacy-policy.html">隐私政策</a> · <a href="ChaFang-user-agreement.html">用户协议</a></p>
+      <p class="en"><a href="ChaFang-privacy-policy.html">Privacy Policy</a> · <a href="ChaFang-user-agreement.html">User Agreement</a></p>
+    </section>
+
+    <footer>
+      <span class="zh">ChaFang · 手作奶茶配方</span>
+      <span class="en">ChaFang · homemade milk tea</span>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var key = "chafang-docs-lang";
+      function apply(lang) {
+        lang = lang === "en" ? "en" : "zh";
+        document.documentElement.setAttribute("data-lang", lang);
+        document.documentElement.lang = lang === "en" ? "en" : "zh-Hans";
+        try { localStorage.setItem(key, lang); } catch (e) {}
+      }
+      function start() {
+        var q = new URLSearchParams(location.search).get("lang");
+        var stored = null;
+        try { stored = localStorage.getItem(key); } catch (e) {}
+        var sys = (navigator.language || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+        apply(q === "en" || q === "zh" ? q : (stored || sys));
+      }
+      document.querySelectorAll(".lang button").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-set")); });
+      });
+      start();
+    })();
+  </script>
+</body>
+</html>
