@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kismora Support</title>
+  <style>
+    :root { --cream:#F6F0E6; --paper:#FFFBF4; --ink:#1C2140; --ink-soft:#6A6F8A; --line:#E6DCCB; --coral:#E24A3A; --gold:#C9922A; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif; background: var(--cream); color: var(--ink); line-height: 1.65; }
+    html[data-lang="zh"] .en { display: none; }
+    html[data-lang="en"] .zh { display: none; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+    header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+    .brand { display: flex; flex-direction: column; gap: 4px; }
+    .brand strong { font-size: 22px; }
+    .brand span { color: var(--ink-soft); font-size: 13px; font-weight: 500; }
+    .lang { display: flex; background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 3px; flex-shrink: 0; }
+    .lang button { border: 0; background: transparent; color: var(--ink-soft); font: 600 12px/1 inherit; padding: 8px 12px; border-radius: 999px; cursor: pointer; }
+    html[data-lang="zh"] .lang [data-set="zh"], html[data-lang="en"] .lang [data-set="en"] { background: var(--coral); color: #fff; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+    .meta { color: var(--ink-soft); font-size: 13px; margin-bottom: 24px; }
+    article { background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: 24px 22px; }
+    h2 { font-size: 17px; margin: 28px 0 10px; color: var(--coral); }
+    article h2:first-child { margin-top: 0; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 1.15em; }
+    li { margin: 6px 0; }
+    a { color: var(--gold); }
+    footer { margin-top: 28px; font-size: 13px; color: var(--ink-soft); }
+    footer a { margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <strong class="zh">Kismora</strong>
+        <strong class="en">Kismora</strong>
+        <span class="zh">决定助手 · iPhone</span>
+        <span class="en">Decision helper · iPhone</span>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="zh">中文</button>
+        <button type="button" data-set="en">English</button>
+      </div>
+    </header>
+    <h1 class="zh">支持</h1>
+    <h1 class="en">Support</h1>
+    <p class="meta zh">Kismora 1.0 · iPhone · iOS 15 及以上 · 仅竖屏</p>
+    <p class="meta en">Kismora 1.0 · iPhone · iOS 15+ · Portrait only</p>
+    <article>
+      <h2 class="zh">1. 常用问题</h2>
+      <h2 class="en">1. Common questions</h2>
+      <ul>
+        <li class="zh">轮盘不转：请确认至少有两个非空选项，并在转动结束前不要离开页面。</li>
+        <li class="en">Wheel will not spin: keep at least two non-empty options, and stay on the page until it stops.</li>
+        <li class="zh">清单不见了：数据只存在本机。卸载、更换设备或在设置中清空清单后无法恢复。</li>
+        <li class="en">Lists disappeared: data is on-device only. Uninstalling, switching devices, or clearing lists in Settings cannot be undone.</li>
+        <li class="zh">语言：在「我的 → 设置」中选择中文、英文或跟随系统。</li>
+        <li class="en">Language: choose Chinese, English, or System in Me → Settings.</li>
+        <li class="zh">触感：可在设置中关闭。</li>
+        <li class="en">Haptics can be turned off in Settings.</li>
+        <li class="zh">摇一摇：在轮盘、硬币、骰子、是或否、抽数字页面摇动手机，可以再做一次决定。</li>
+        <li class="en">Shake: on the wheel, coin, dice, yes/no, or number screens, shake the phone to decide again.</li>
+        <li class="zh">复制清单：在清单页向右滑，或长按后选择「复制」。</li>
+        <li class="en">Duplicate a list: swipe right on Lists, or long-press and choose Duplicate.</li>
+        <li class="zh">记录里的轮盘结果可以「做成清单」，选项会按当时的内容加回来。</li>
+        <li class="en">Wheel results in the log can be saved back as a list with the original options.</li>
+        <li class="zh">清空清单后，可在「设置」里恢复示例清单。</li>
+        <li class="en">After clearing lists, restore the sample lists in Settings.</li>
+      </ul>
+      <h2 class="zh">2. 联系我们</h2>
+      <h2 class="en">2. Contact</h2>
+      <p class="zh">邮件：<a href="mailto:support@juezeqi.app">support@juezeqi.app</a>。请注明系统版本与现象，便于我们排查。</p>
+      <p class="en">Email <a href="mailto:support@juezeqi.app">support@juezeqi.app</a>. Include your iOS version and what you saw.</p>
+      <h2 class="zh">3. 设备标识</h2>
+      <h2 class="en">3. Device identifier</h2>
+      <p class="zh">在「设置 → 关于」中连续轻点版本号十次，可复制本机开发标识，便于沟通问题。该标识仅保存在本机钥匙串。</p>
+      <p class="en">Tap the version label ten times in Settings → About to copy a local developer identifier. It is stored only in the on-device keychain.</p>
+    </article>
+    <footer>
+      <a class="zh" href="Kismora-privacy-policy.html">隐私政策</a>
+      <a class="en" href="Kismora-privacy-policy.html">Privacy Policy</a>
+      <a class="zh" href="Kismora-user-agreement.html">用户协议</a>
+      <a class="en" href="Kismora-user-agreement.html">User Agreement</a>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var key = "jueze-docs-lang";
+      function apply(lang) {
+        lang = lang === "en" ? "en" : "zh";
+        document.documentElement.setAttribute("data-lang", lang);
+        document.documentElement.lang = lang === "en" ? "en" : "zh-Hans";
+        try { localStorage.setItem(key, lang); } catch (e) {}
+      }
+      function start() {
+        var q = new URLSearchParams(location.search).get("lang");
+        var stored = null;
+        try { stored = localStorage.getItem(key); } catch (e) {}
+        var sys = (navigator.language || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+        apply(q === "en" || q === "zh" ? q : (stored || sys));
+      }
+      document.querySelectorAll(".lang button").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-set")); });
+      });
+      start();
+    })();
+  </script>
+</body>
+</html>
