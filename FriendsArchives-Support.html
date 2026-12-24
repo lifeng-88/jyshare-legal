@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friends Archives Support</title>
+  <style>
+    :root {
+      --paper: #fef1f1;
+      --cream: #fff8f6;
+      --rose: #e86b94;
+      --ink: #291f26;
+      --soft: #615156;
+      --line: rgba(232, 107, 148, 0.22);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fff 0%, var(--paper) 28%, #f8dce4 100%);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 16px; margin-bottom: 24px;
+    }
+    .brand { font-weight: 800; color: var(--rose); letter-spacing: 0.02em; }
+    h1 { font-size: 1.7rem; margin: 6px 0 4px; }
+    .meta { color: var(--soft); font-size: 0.92rem; }
+    .lang {
+      display: inline-flex; background: #fff; border: 1px solid var(--line);
+      border-radius: 999px; padding: 4px; flex-shrink: 0;
+    }
+    .lang button {
+      border: 0; background: transparent; color: var(--soft);
+      font-weight: 700; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+    }
+    .lang button.active { background: var(--rose); color: #fff; }
+    article {
+      background: var(--cream); border: 1px solid var(--line);
+      border-radius: 22px; padding: 28px 24px; box-shadow: 0 10px 30px rgba(232, 107, 148, 0.12);
+    }
+    h2 { font-size: 1.12rem; margin: 1.4em 0 0.45em; color: var(--rose); }
+    p, li { color: var(--ink); }
+    ul { padding-left: 1.2em; }
+    a { color: var(--rose); font-weight: 700; }
+    .contact {
+      margin-top: 18px; padding: 16px 18px; border-radius: 16px;
+      background: #fff; border: 1px solid var(--line);
+    }
+    footer { margin-top: 28px; color: var(--soft); font-size: 0.88rem; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 12px 18px; margin-bottom: 10px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">Friends Archives</div>
+        <h1 data-zh>帮助与支持</h1>
+        <h1 data-en hidden>Help &amp; Support</h1>
+        <p class="meta" data-zh>Salt &amp; Milk Bunny · iPhone · iOS 15 及以上</p>
+        <p class="meta" data-en hidden>Salt &amp; Milk Bunny · iPhone · iOS 15 or later</p>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="zh">中文</button>
+        <button type="button" data-set="en">English</button>
+      </div>
+    </header>
+
+    <article data-zh>
+      <p>Friends Archives 是一本收在手机里的粉色同学录。你可以写下自己的一页，给朋友建档案、贴照片，在「今天」随机翻开一位朋友，并在生日当天收到提醒。</p>
+
+      <h2>常用操作</h2>
+      <ul>
+        <li><strong>新建档案：</strong>在「档案」页点右上角加号，姓名或昵称至少填一个后保存。</li>
+        <li><strong>我的档案：</strong>打开「我的」，点顶部卡片即可编辑头像、姓名、生日和喜好。</li>
+        <li><strong>贴照片：</strong>编辑档案时点头像，从相册选择或拍照，保存后会出现在列表和纸质页上。</li>
+        <li><strong>翻档案本：</strong>在「我的」点「翻开档案本」，左右滑动即可一页页看。</li>
+        <li><strong>生日提醒：</strong>在「我的」打开开关，并允许系统通知。点开通知会跳到对应朋友。</li>
+        <li><strong>语言：</strong>「我的 → 设置」可在跟随系统、简体中文、English 之间切换。界面会马上更换；你亲手写的内容不会被翻译。未改过的演示档案会跟着语言切换。</li>
+        <li><strong>备份：</strong>「我的 → 备份与恢复」可导出包含文字和照片的文件。换机前请把这份文件带走。</li>
+      </ul>
+
+      <h2>常见问题</h2>
+      <p><strong>数据在哪里？</strong>只保存在这台 iPhone，没有云端账号。卸载应用后数据一般会消失，请先导出备份。</p>
+      <p><strong>为什么点不了头像或星座？</strong>请进入「编辑档案」：点顶部整块区域更换头像；点星座格子可选 12 星座。改生日仍会自动对应星座。</p>
+      <p><strong>收不到生日通知？</strong>确认已打开应用内提醒，并在 iPhone「设置 → 通知 → Friends Archives」允许通知。系统拒绝后，可在提醒失败提示里前往系统设置。</p>
+      <p><strong>分享会泄露什么？</strong>只有你点分享或导出时，内容才会离开本机。请不要把别人的电话、微信发给无关的人。</p>
+      <p><strong>演示档案能删吗？</strong>可以。删掉或改过的档案不会在切换语言时被重置。</p>
+
+      <h2>系统要求</h2>
+      <ul>
+        <li>设备：iPhone（不支持 iPad 作为目标设备）</li>
+        <li>系统：iOS 15.0 或更高版本</li>
+        <li>方向：仅竖屏</li>
+      </ul>
+
+      <div class="contact">
+        <strong>联系我们</strong>
+        <p>邮件：<a href="mailto:hello@saltmilk.app">hello@saltmilk.app</a><br>
+        应用：Friends Archives<br>
+        Bundle ID：com.saltmilk.FriendsArchives</p>
+        <p>来信请尽量说明系统版本、问题出现的页面，以及是否可以复现。我们通常在工作日回复。</p>
+      </div>
+    </article>
+
+    <article data-en hidden>
+      <p>Friends Archives is a pink classmate book on your iPhone. Write your own page, keep friends’ archives and photos, draw someone on Today, and get a ping on birthday morning.</p>
+
+      <h2>How to use</h2>
+      <ul>
+        <li><strong>New archive:</strong> Tap + on Archives. Save after adding at least a name or nickname.</li>
+        <li><strong>Your page:</strong> Open Me and tap the top card to edit photo, name, birthday, and favorites.</li>
+        <li><strong>Photos:</strong> In the editor, tap the avatar, pick from the library or take a photo, then save.</li>
+        <li><strong>Flip the yearbook:</strong> On Me, tap Flip the yearbook and swipe sideways.</li>
+        <li><strong>Birthday reminders:</strong> Turn the switch on under Me and allow notifications. Tapping a notification opens that friend.</li>
+        <li><strong>Language:</strong> Me → Settings. Follow system, Simplified Chinese, or English. Chrome updates at once; words you typed are not translated. Unedited demo archives follow the language.</li>
+        <li><strong>Backup:</strong> Me → Backup &amp; restore exports text and photos. Take that file with you when you switch phones.</li>
+      </ul>
+
+      <h2>FAQ</h2>
+      <p><strong>Where is my data?</strong> On this iPhone only. There is no cloud account. Uninstalling the app usually deletes it, so export a backup first.</p>
+      <p><strong>Photo or zodiac won’t edit?</strong> Open Edit archive. Tap the whole header to change the photo. Tap the zodiac field to pick a sign. Changing birthday still updates the sign automatically.</p>
+      <p><strong>No birthday notification?</strong> Enable the in-app reminder and allow alerts in iOS Settings → Notifications → Friends Archives. If permission was denied, use Open Settings on the in-app alert.</p>
+      <p><strong>What leaves my phone when I share?</strong> Only what you choose to share or export. Do not send someone else’s phone or WeChat to people who should not have it.</p>
+      <p><strong>Can I delete demo archives?</strong> Yes. Deleted or edited demos are not reset when you change language.</p>
+
+      <h2>Requirements</h2>
+      <ul>
+        <li>Device: iPhone (not targeted at iPad)</li>
+        <li>System: iOS 15.0 or later</li>
+        <li>Orientation: portrait only</li>
+      </ul>
+
+      <div class="contact">
+        <strong>Contact</strong>
+        <p>Email: <a href="mailto:hello@saltmilk.app">hello@saltmilk.app</a><br>
+        App: Friends Archives<br>
+        Bundle ID: com.saltmilk.FriendsArchives</p>
+        <p>Please include your iOS version, which screen you were on, and whether you can reproduce the issue. We usually reply on weekdays.</p>
+      </div>
+    </article>
+
+    <footer>
+      <nav>
+        <a href="FriendsArchives-PrivacyPolicy.html" data-zh>隐私政策</a>
+        <a href="FriendsArchives-PrivacyPolicy.html" data-en hidden>Privacy Policy</a>
+        <a href="FriendsArchives-UserAgreement.html" data-zh>用户协议</a>
+        <a href="FriendsArchives-UserAgreement.html" data-en hidden>User Agreement</a>
+        <a href="FriendsArchives-Support.html" data-zh>帮助与支持</a>
+        <a href="FriendsArchives-Support.html" data-en hidden>Support</a>
+      </nav>
+      <div>Salt &amp; Milk Bunny · Friends Archives · com.saltmilk.FriendsArchives</div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var key = "friendsarchives-lang";
+      var saved = localStorage.getItem(key);
+      var lang = saved || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+      function apply(next) {
+        lang = next;
+        localStorage.setItem(key, next);
+        document.documentElement.lang = next === "zh" ? "zh-CN" : "en";
+        document.querySelectorAll("[data-zh]").forEach(function (el) { el.hidden = next !== "zh"; });
+        document.querySelectorAll("[data-en]").forEach(function (el) { el.hidden = next !== "en"; });
+        document.querySelectorAll(".lang button").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set") === next);
+        });
+      }
+      document.querySelectorAll(".lang button").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-set")); });
+      });
+      apply(lang);
+    })();
+  </script>
+</body>
+</html>
