@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>User Agreement · Rose-Line</title>
+<script>
+(function () {
+  var key = "sketchstudio-doc-lang";
+  var lang = "en";
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === "zh" || saved === "en") lang = saved;
+    else if ((navigator.language || "").toLowerCase().indexOf("zh") === 0) lang = "zh";
+  } catch (e) {}
+  document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+  document.documentElement.setAttribute("data-lang", lang);
+  document.title = lang === "zh" ? "用户协议 · Rose-Line" : "User Agreement · Rose-Line";
+})();
+</script>
+<style>
+  :root {
+    --paper: #f9f1ee;
+    --card: #fff9f7;
+    --ink: #6b524f;
+    --soft: #9e827d;
+    --line: #e8d5d0;
+    --accent: #c4747a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  html[data-lang="zh"] .lang-en { display: none !important; }
+  html[data-lang="en"] .lang-zh { display: none !important; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 72px; }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .brand {
+    font-family: "Iowan Old Style", Palatino, "Songti SC", "STSong", serif;
+    font-size: 20px;
+  }
+  .switch { display: flex; gap: 8px; }
+  .switch button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .switch button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  h1 {
+    font-family: "Iowan Old Style", Palatino, "Songti SC", "STSong", serif;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 8px;
+  }
+  .updated { color: var(--soft); margin: 0 0 18px; font-size: 14px; }
+  nav.docs { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
+  nav.docs a { color: var(--accent); text-decoration: none; }
+  nav.docs a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+  main {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 8px 28px 20px;
+  }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  footer { margin-top: 22px; color: var(--soft); font-size: 13px; }
+  @media (max-width: 640px) {
+    h1 { font-size: 32px; }
+    main { padding: 4px 18px 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="lang-zh">Rose-Line</span><span class="lang-en">Rose-Line</span></div>
+    <div class="switch" role="group" aria-label="Language">
+      <button type="button" data-set="zh" aria-pressed="false">中文</button>
+      <button type="button" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+  <header>
+    <h1><span class="lang-zh">用户协议</span><span class="lang-en">User Agreement</span></h1>
+    <p class="updated"><span class="lang-zh">生效日期：2026年12月9日</span><span class="lang-en">Effective date: 9 December 2026</span></p>
+    <nav class="docs" aria-label="Documents">
+      <a href="sketchstudio-privacy-policy.html"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy Policy</span></a>
+      <a href="sketchstudio-user-agreement.html" aria-current="page"><span class="lang-zh">用户协议</span><span class="lang-en">User Agreement</span></a>
+      <a href="sketchstudio-support.html"><span class="lang-zh">支持</span><span class="lang-en">Support</span></a>
+    </nav>
+  </header>
+  <main>
+    <article class="lang-zh">
+      <p>使用 Rose-Line 即表示你同意本协议。如果你不同意，请停止使用并删除应用。</p>
+      <h2>应用做什么</h2>
+      <p>Rose-Line 在 iPhone 上把你提供的照片画成素描、线稿、彩描或彩铅。你可以调整线条、颜色和纸张，把作品收藏在这台手机上，保存到相册，或通过系统分享发送。应用需要 iOS 15 或更高版本，仅支持 iPhone 竖屏使用。</p>
+      <h2>使用许可</h2>
+      <p>在你遵守本协议的前提下，开发者授予你一项个人的、不可转让的、非独占的许可，以便在你拥有或控制的 iPhone 上使用本应用。你不能出售、出租、反向工程或复制应用本身，法律明确允许的情形除外。</p>
+      <h2>你的内容</h2>
+      <p>你对照片、以及由这些照片生成的作品，保留你原本拥有的权利。开发者不因你使用应用而取得这些内容的所有权。收藏在应用里的原图和成图保存在你的设备上，由你决定保留或删除。</p>
+      <h2>可以如何使用</h2>
+      <ul>
+        <li>请只使用你有权处理的照片和图片链接。</li>
+        <li>不要用应用制作或传播侵害他人著作权、肖像权、隐私或其他合法权益的内容。</li>
+        <li>不要用应用从事违法活动，或干扰应用与设备的正常运行。</li>
+      </ul>
+      <h2>网络图片</h2>
+      <p>粘贴链接并载入，表示你确认自己有权从该地址获取这张图片。下载由你的设备直接向该地址发起。图片无法打开、体积过大或被网站拒绝时，应用会提示失败，开发者不保证任意链接都能载入。</p>
+      <h2>隐私</h2>
+      <p>应用如何处理照片、权限和本地作品，见<a href="sketchstudio-privacy-policy.html">隐私政策</a>。该政策是本协议的一部分。</p>
+      <h2>可用性和变更</h2>
+      <p>画风、颜色和界面可能会随版本更新。开发者可以修改、暂停或停止应用的部分功能。协议如有实质变更，会更新本页的生效日期。变更生效后你继续使用，表示你接受更新后的协议。</p>
+      <h2>免责声明</h2>
+      <p>应用按现有状况提供。绘制结果取决于照片和你选择的参数，开发者不保证某一张图会达到特定的艺术效果，也不保证应用始终不间断、无差错。在法律允许的范围内，开发者不对因使用或无法使用应用造成的间接损失负责，包括作品丢失。请自行保留你需要长期保存的图片；保存到系统相册是一种方式。</p>
+      <h2>联系</h2>
+      <p>本应用没有独立账号。有关本协议的问题，请通过 App Store 上「Rose-Line」页面的开发者支持入口联系。</p>
+    </article>
+    <article class="lang-en">
+      <p>Using Rose-Line means you agree to this agreement. If you do not agree, stop using the app and delete it.</p>
+      <h2>What the app does</h2>
+      <p>Rose-Line turns a photo you provide into a pencil sketch, line drawing, color sketch, or pastel on an iPhone. You can adjust lines, colors, and paper, keep a piece on this phone, save it to Photos, or send it through the system share sheet. The app requires iOS 15 or later and is for iPhone in portrait.</p>
+      <h2>License</h2>
+      <p>If you follow this agreement, the developer grants you a personal, non-transferable, non-exclusive license to use the app on iPhones you own or control. You may not sell, rent, reverse engineer, or copy the app itself, except where the law expressly allows it.</p>
+      <h2>Your content</h2>
+      <p>You keep the rights you already have in your photos and in the drawings made from them. The developer does not take ownership of that content because you use the app. Originals and drawings saved in the app stay on your device, and you decide whether to keep or delete them.</p>
+      <h2>Acceptable use</h2>
+      <ul>
+        <li>Use only photos and image links you have the right to use.</li>
+        <li>Do not use the app to create or distribute material that infringes someone else’s copyright, likeness, privacy, or other rights.</li>
+        <li>Do not use the app for unlawful activity, or to interfere with the app or the device.</li>
+      </ul>
+      <h2>Web images</h2>
+      <p>Pasting a link and loading it means you confirm you may retrieve that image from that address. The download goes directly from your device to the address. If an image cannot be opened, is too large, or is refused by the site, the app reports the failure. The developer does not promise that every link will load.</p>
+      <h2>Privacy</h2>
+      <p>How the app handles photos, permissions, and works stored on the device is described in the <a href="sketchstudio-privacy-policy.html">Privacy Policy</a>. That policy is part of this agreement.</p>
+      <h2>Availability and changes</h2>
+      <p>Styles, colors, and the interface may change in later versions. The developer may modify, pause, or stop parts of the app. If this agreement changes in a material way, the effective date on this page will be updated. Continuing to use the app after that date means you accept the updated agreement.</p>
+      <h2>Disclaimer</h2>
+      <p>The app is provided as it is. A drawing depends on the photo and the settings you choose. The developer does not promise a particular artistic result, or that the app will always be uninterrupted and error-free. To the extent the law allows, the developer is not liable for indirect loss arising from use or inability to use the app, including loss of a piece. Keep your own copy of images you need to preserve. Saving to Photos is one way to do that.</p>
+      <h2>Contact</h2>
+      <p>The app has no separate account system. Questions about this agreement can be sent through the developer support entry on the Rose-Line page in the App Store.</p>
+    </article>
+  </main>
+  <footer>
+    <span class="lang-zh">Rose-Line</span>
+    <span class="lang-en">Rose-Line</span>
+  </footer>
+</div>
+<script>
+(function () {
+  var key = "sketchstudio-doc-lang";
+  var titles = { zh: "用户协议 · Rose-Line", en: "User Agreement · Rose-Line" };
+  function apply(lang) {
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll(".switch button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-set") === lang ? "true" : "false");
+    }
+    try { localStorage.setItem(key, lang); } catch (e) {}
+  }
+  apply(document.documentElement.getAttribute("data-lang") || "en");
+  var buttons = document.querySelectorAll(".switch button");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () { apply(this.getAttribute("data-set")); });
+  }
+})();
+</script>
+</body>
+</html>

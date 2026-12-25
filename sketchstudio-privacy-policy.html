@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Privacy Policy · Rose-Line</title>
+<script>
+(function () {
+  var key = "sketchstudio-doc-lang";
+  var lang = "en";
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === "zh" || saved === "en") lang = saved;
+    else if ((navigator.language || "").toLowerCase().indexOf("zh") === 0) lang = "zh";
+  } catch (e) {}
+  document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+  document.documentElement.setAttribute("data-lang", lang);
+  document.title = lang === "zh" ? "隐私政策 · Rose-Line" : "Privacy Policy · Rose-Line";
+})();
+</script>
+<style>
+  :root {
+    --paper: #f9f1ee;
+    --card: #fff9f7;
+    --ink: #6b524f;
+    --soft: #9e827d;
+    --line: #e8d5d0;
+    --accent: #c4747a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  html[data-lang="zh"] .lang-en { display: none !important; }
+  html[data-lang="en"] .lang-zh { display: none !important; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 72px; }
+  header { margin-bottom: 28px; }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .brand {
+    font-family: "Iowan Old Style", Palatino, "Songti SC", "STSong", serif;
+    font-size: 20px;
+    letter-spacing: 0.01em;
+  }
+  .switch { display: flex; gap: 8px; }
+  .switch button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .switch button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  h1 {
+    font-family: "Iowan Old Style", Palatino, "Songti SC", "STSong", serif;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 8px;
+  }
+  .updated { color: var(--soft); margin: 0 0 18px; font-size: 14px; }
+  nav.docs { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
+  nav.docs a { color: var(--accent); text-decoration: none; }
+  nav.docs a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+  main {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 8px 28px 20px;
+  }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  footer { margin-top: 22px; color: var(--soft); font-size: 13px; }
+  @media (max-width: 640px) {
+    h1 { font-size: 32px; }
+    main { padding: 4px 18px 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="lang-zh">Rose-Line</span><span class="lang-en">Rose-Line</span></div>
+    <div class="switch" role="group" aria-label="Language">
+      <button type="button" data-set="zh" aria-pressed="false">中文</button>
+      <button type="button" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+  <header>
+    <h1><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy Policy</span></h1>
+    <p class="updated"><span class="lang-zh">生效日期：2026年12月9日</span><span class="lang-en">Effective date: 9 December 2026</span></p>
+    <nav class="docs" aria-label="Documents">
+      <a href="sketchstudio-privacy-policy.html" aria-current="page"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy Policy</span></a>
+      <a href="sketchstudio-user-agreement.html"><span class="lang-zh">用户协议</span><span class="lang-en">User Agreement</span></a>
+      <a href="sketchstudio-support.html"><span class="lang-zh">支持</span><span class="lang-en">Support</span></a>
+    </nav>
+  </header>
+  <main>
+    <article class="lang-zh">
+      <p>Rose-Line 是一款在 iPhone 上把照片画成素描、线稿、彩描或彩铅的应用。本政策说明这款应用如何处理与你有关的信息。</p>
+      <h2>我们处理哪些信息</h2>
+      <p>应用只处理完成绘制所需要的内容：</p>
+      <ul>
+        <li>你从相册选择的照片、用相机拍摄的照片，或通过你粘贴的图片链接下载的图片。</li>
+        <li>在这台手机上生成并收藏的作品，包括原图、成图、缩略图，以及你填写的作品名称。</li>
+      </ul>
+      <p>这些内容用于预览、调整画风和颜色、收藏、保存到相册，以及通过系统分享发送。</p>
+      <h2>处理发生在这台手机上</h2>
+      <p>素描、线稿、彩描和彩铅都在你的 iPhone 上完成。开发者不运营接收这些照片的服务器，也不会把你的照片或作品上传到自己的服务器。</p>
+      <h2>网络图片</h2>
+      <p>只有当你自己粘贴图片地址并选择载入时，手机会直接向该地址请求图片。请求发往你填写的网站，而不是发往本应用的开发者。请只载入你有权使用的图片。该网站可能会按照它自己的规则记录这次访问。</p>
+      <h2>我们不收集的内容</h2>
+      <ul>
+        <li>不要求注册账号，不收集姓名、电话号码、电子邮箱或精确位置。</li>
+        <li>不投放广告，不接入第三方统计，不做跨应用跟踪，不出售个人信息。</li>
+      </ul>
+      <h2>系统权限</h2>
+      <ul>
+        <li>照片：在你选择图片时读取该图片，以便进行绘制。</li>
+        <li>相机：在你拍摄时使用相机，拍下的照片用于绘制。</li>
+        <li>添加到相册：在你要求保存时，把成图写入系统相册。</li>
+      </ul>
+      <p>你可以拒绝这些权限。拒绝之后，对应的功能不可用，应用的其他功能仍可使用。权限可在 iOS 的设置中随时更改。</p>
+      <h2>保存与删除</h2>
+      <p>收藏的原图和成图保存在本应用在这台手机上的目录里。你可以在「作品」中删除单张作品。删除应用会移除应用内保存的作品。已经保存到系统相册，或已经通过系统分享发送出去的副本，不会因应用内删除而消失。</p>
+      <h2>分享</h2>
+      <p>你点击分享时，由 iOS 的分享面板把图片交给你选择的应用或联系人。图片离开这台手机之后，如何处理由接收方决定。</p>
+      <h2>儿童</h2>
+      <p>本应用面向普通用户，不以 13 岁以下儿童为服务对象，也不会有意收集儿童的个人信息。</p>
+      <h2>政策更新</h2>
+      <p>如果本政策有实质变更，会更新本页顶部的生效日期。在变更生效后继续使用应用，表示你了解更新后的政策。</p>
+      <h2>联系</h2>
+      <p>本应用没有独立账号。如对本政策有疑问，请通过 App Store 上「Rose-Line」页面的开发者支持入口联系。也可以先查看<a href="sketchstudio-support.html">支持页面</a>。</p>
+    </article>
+    <article class="lang-en">
+      <p>Rose-Line is an iPhone app that turns a photo into a pencil sketch, line drawing, color sketch, or pastel. This policy explains how the app handles information related to you.</p>
+      <h2>Information the app handles</h2>
+      <p>The app handles only what it needs to draw:</p>
+      <ul>
+        <li>A photo you choose from your library, take with the camera, or download from an image link you paste.</li>
+        <li>Works saved on this iPhone, including the original, the drawing, a thumbnail, and the title you give a piece.</li>
+      </ul>
+      <p>This content is used to preview and adjust a drawing, keep it in the app, save it to Photos, and send it through the system share sheet.</p>
+      <h2>Drawing stays on this iPhone</h2>
+      <p>Pencil, line, color, and pastel drawings are made on your iPhone. The developer does not run a server that receives these photos, and does not upload your photos or drawings to a server of its own.</p>
+      <h2>Web images</h2>
+      <p>A download happens only when you paste an image address and choose to load it. The iPhone requests that image directly from the address you entered, not from the developer. Load only images you have the right to use. The site you contact may keep its own record of the request under its own rules.</p>
+      <h2>What the app does not collect</h2>
+      <ul>
+        <li>No account is required. The app does not collect your name, phone number, email address, or precise location.</li>
+        <li>The app does not show ads, use third-party analytics, track you across apps, or sell personal information.</li>
+      </ul>
+      <h2>System permissions</h2>
+      <ul>
+        <li>Photos: to read the picture you select so it can be drawn.</li>
+        <li>Camera: to take a photo when you choose to, and then draw from it.</li>
+        <li>Add to Photos: to write a finished image into your photo library when you ask to save it.</li>
+      </ul>
+      <p>You can decline these permissions. The related action will be unavailable, and the rest of the app will still work. You can change permissions later in iOS Settings.</p>
+      <h2>Storage and deletion</h2>
+      <p>Saved originals and drawings stay in this app’s folder on this iPhone. You can delete a single piece from Works. Deleting the app removes the pieces stored inside it. Copies already saved to Photos, or already sent through the system share sheet, remain where you sent them.</p>
+      <h2>Sharing</h2>
+      <p>When you tap Share, the iOS share sheet hands the image to the app or contact you choose. After it leaves this iPhone, the recipient handles it under their own terms.</p>
+      <h2>Children</h2>
+      <p>Rose-Line is a general-purpose app. It is not directed at children under 13, and it does not knowingly collect personal information from children.</p>
+      <h2>Changes</h2>
+      <p>If this policy changes in a material way, the effective date at the top of this page will be updated. Continuing to use the app after that date means you have seen the updated policy.</p>
+      <h2>Contact</h2>
+      <p>The app has no separate account system. Questions about this policy can be sent through the developer support entry on the Rose-Line page in the App Store. The <a href="sketchstudio-support.html">support page</a> covers everyday use.</p>
+    </article>
+  </main>
+  <footer>
+    <span class="lang-zh">Rose-Line</span>
+    <span class="lang-en">Rose-Line</span>
+  </footer>
+</div>
+<script>
+(function () {
+  var key = "sketchstudio-doc-lang";
+  var titles = { zh: "隐私政策 · Rose-Line", en: "Privacy Policy · Rose-Line" };
+  function apply(lang) {
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll(".switch button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-set") === lang ? "true" : "false");
+    }
+    try { localStorage.setItem(key, lang); } catch (e) {}
+  }
+  apply(document.documentElement.getAttribute("data-lang") || "en");
+  var buttons = document.querySelectorAll(".switch button");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () { apply(this.getAttribute("data-set")); });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Support · Rose-Line</title>
+<script>
+(function () {
+  var key = "sketchstudio-doc-lang";
+  var lang = "en";
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === "zh" || saved === "en") lang = saved;
+    else if ((navigator.language || "").toLowerCase().indexOf("zh") === 0) lang = "zh";
+  } catch (e) {}
+  document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+  document.documentElement.setAttribute("data-lang", lang);
+  document.title = lang === "zh" ? "支持 · Rose-Line" : "Support · Rose-Line";
+})();
+</script>
+<style>
+  :root {
+    --paper: #f9f1ee;
+    --card: #fff9f7;
+    --ink: #6b524f;
+    --soft: #9e827d;
+    --line: #e8d5d0;
+    --accent: #c4747a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  html[data-lang="zh"] .lang-en { display: none !important; }
+  html[data-lang="en"] .lang-zh { display: none !important; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 72px; }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .brand {
+    font-family: "Iowan Old Style", Palatino, "Songti SC", "STSong", serif;
+    font-size: 20px;
+  }
+  .switch { display: flex; gap: 8px; }
+  .switch button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .switch button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  h1 {
+    font-family: "Iowan Old Style", Palatino, "Songti SC", "STSong", serif;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 8px;
+  }
+  .updated { color: var(--soft); margin: 0 0 18px; font-size: 14px; }
+  nav.docs { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
+  nav.docs a { color: var(--accent); text-decoration: none; }
+  nav.docs a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+  main {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 8px 28px 20px;
+  }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ol, ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  footer { margin-top: 22px; color: var(--soft); font-size: 13px; }
+  @media (max-width: 640px) {
+    h1 { font-size: 32px; }
+    main { padding: 4px 18px 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="lang-zh">Rose-Line</span><span class="lang-en">Rose-Line</span></div>
+    <div class="switch" role="group" aria-label="Language">
+      <button type="button" data-set="zh" aria-pressed="false">中文</button>
+      <button type="button" data-set="en" aria-pressed="false">English</button>
+    </div>
+  </div>
+  <header>
+    <h1><span class="lang-zh">支持</span><span class="lang-en">Support</span></h1>
+    <p class="updated"><span class="lang-zh">适用于 iPhone 上的 Rose-Line</span><span class="lang-en">For Rose-Line on iPhone</span></p>
+    <nav class="docs" aria-label="Documents">
+      <a href="sketchstudio-privacy-policy.html"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy Policy</span></a>
+      <a href="sketchstudio-user-agreement.html"><span class="lang-zh">用户协议</span><span class="lang-en">User Agreement</span></a>
+      <a href="sketchstudio-support.html" aria-current="page"><span class="lang-zh">支持</span><span class="lang-en">Support</span></a>
+    </nav>
+  </header>
+  <main>
+    <article class="lang-zh">
+      <p>Rose-Line 把一张照片画成素描、线稿、彩描或彩铅。绘制在这台 iPhone 上完成，作品也留在这台手机上。</p>
+      <h2>怎么开始</h2>
+      <ol>
+        <li>在「创作」里从相册选择、拍摄照片，或粘贴一个可以直接打开的图片链接。</li>
+        <li>选择素描、线稿、彩描或彩铅。线稿和彩描可以改线条颜色，也可以改纸张颜色，或直接使用预设。</li>
+        <li>点「收藏」把作品留在「作品」里。也可以保存到相册，或通过系统分享发送。</li>
+      </ol>
+      <h2>切换语言</h2>
+      <p>打开「关于」，在「语言」里选择「中文」或 English。界面会立刻切换，并在下次打开时保持。主屏幕上的应用名称和系统权限说明，会在下一次启动后更新。</p>
+      <h2>作品存在哪里</h2>
+      <p>收藏的原图和成图在这台手机的应用目录里，不会自动上传。在「作品」里可以再次调整、重命名或删除。删除应用会清除应用内的作品。已经保存到系统相册的副本会留下来。</p>
+      <h2>权限</h2>
+      <ul>
+        <li>相册：读取你选择的照片。</li>
+        <li>相机：拍摄一张用于绘制的照片。</li>
+        <li>添加到相册：把成图保存到系统相册。</li>
+      </ul>
+      <p>如果之前拒绝了权限，可以到 iOS 的「设置」→「Rose-Line」里重新允许。</p>
+      <h2>常见问题</h2>
+      <p><strong>网络图片打不开。</strong>请使用以 http 或 https 开头、并且能在浏览器中直接打开图片的地址。JPG、PNG 和 HEIC 可以载入。图片需要小于 30MB。</p>
+      <p><strong>深色纸上看不清素描。</strong>使用深色纸张时，素描会自动换成浅色铅。</p>
+      <p><strong>这台设备没有相机。</strong>请改用相册或网络图片。</p>
+      <h2>联系</h2>
+      <p>应用内没有账号和客服对话。使用上的问题，请通过 App Store 上「Rose-Line」页面的开发者支持入口联系。</p>
+      <p>相关页面：<a href="sketchstudio-privacy-policy.html">隐私政策</a>、<a href="sketchstudio-user-agreement.html">用户协议</a>。</p>
+    </article>
+    <article class="lang-en">
+      <p>Rose-Line turns a photo into a pencil sketch, line drawing, color sketch, or pastel. Drawing happens on this iPhone, and saved works stay on this phone.</p>
+      <h2>How to start</h2>
+      <ol>
+        <li>On Create, choose a photo, take one, or paste a direct image link.</li>
+        <li>Choose Pencil, Line, Color, or Pastel. Line and color styles can use a different line color and paper color, or you can start from a preset.</li>
+        <li>Tap Save to keep the piece in Works. You can also save it to Photos or send it with the system share sheet.</li>
+      </ol>
+      <h2>Language</h2>
+      <p>Open About and choose 中文 or English under Language. The interface switches immediately and stays that way the next time you open the app. The home-screen name and the system permission text update after the next launch.</p>
+      <h2>Where works live</h2>
+      <p>Saved originals and drawings stay in this app’s folder on this iPhone and are not uploaded. In Works you can adjust a piece again, rename it, or delete it. Deleting the app removes works stored inside it. Copies already saved to Photos remain.</p>
+      <h2>Permissions</h2>
+      <ul>
+        <li>Photos: to read the picture you select.</li>
+        <li>Camera: to take a photo to draw from.</li>
+        <li>Add to Photos: to save a finished image to your photo library.</li>
+      </ul>
+      <p>If you previously declined a permission, you can allow it again in iOS Settings → Rose-Line.</p>
+      <h2>Common questions</h2>
+      <p><strong>A web image will not load.</strong> Use an address that starts with http or https and opens the image directly in a browser. JPG, PNG, and HEIC can be loaded. The image needs to be under 30 MB.</p>
+      <p><strong>A pencil sketch disappears on dark paper.</strong> Dark paper automatically switches the pencil to a light stroke.</p>
+      <p><strong>This device has no camera.</strong> Use Photos or a web image instead.</p>
+      <h2>Contact</h2>
+      <p>There is no account or in-app chat. For help with the app, use the developer support entry on the Rose-Line page in the App Store.</p>
+      <p>Related pages: <a href="sketchstudio-privacy-policy.html">Privacy Policy</a> and <a href="sketchstudio-user-agreement.html">User Agreement</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <span class="lang-zh">Rose-Line</span>
+    <span class="lang-en">Rose-Line</span>
+  </footer>
+</div>
+<script>
+(function () {
+  var key = "sketchstudio-doc-lang";
+  var titles = { zh: "支持 · Rose-Line", en: "Support · Rose-Line" };
+  function apply(lang) {
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+    document.documentElement.setAttribute("data-lang", lang);
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll(".switch button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-set") === lang ? "true" : "false");
+    }
+    try { localStorage.setItem(key, lang); } catch (e) {}
+  }
+  apply(document.documentElement.getAttribute("data-lang") || "en");
+  var buttons = document.querySelectorAll(".switch button");
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () { apply(this.getAttribute("data-set")); });
+  }
+})();
+</script>
+</body>
+</html>
